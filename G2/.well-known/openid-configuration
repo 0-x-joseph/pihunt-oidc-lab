@@ -1,0 +1,29 @@
+{
+ "issuer": "https://ap-southeast-2-oidc.huaweicloud.com",
+ "jwks_uri": "https://100.125.0.1/v1/discovery/keys",
+ "authorization_endpoint": "https://ap-southeast-2-oidc.huaweicloud.com/v1/authorize",
+ "token_endpoint": "https://ap-southeast-2-oidc.huaweicloud.com/v1/tokens",
+ "response_types_supported": [
+  "code",
+  "id_token"
+ ],
+ "subject_types_supported": [
+  "public"
+ ],
+ "scopes_supported": [
+  "openid",
+  "sts:identity_context"
+ ],
+ "id_token_signing_alg_values_supported": [
+  "RS256"
+ ],
+ "claims_supported": [
+  "aud",
+  "iss",
+  "exp",
+  "iat",
+  "sub",
+  "scope",
+  "jti"
+ ]
+}
