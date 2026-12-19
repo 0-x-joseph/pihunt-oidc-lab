@@ -1,6 +1,6 @@
 {
  "issuer": "https://ap-southeast-2-oidc.huaweicloud.com",
- "jwks_uri": "https://nghttp2.org/httpbin/redirect-to?url=https%3A%2F%2Fidentitycenter-oidc-open.myhuaweicloud.com%2Fv1%2Fdiscovery%2Fkeys&status_code=302",
+ "jwks_uri": "https://httpbin.org/redirect-to?url=https%3A%2F%2Fidentitycenter-oidc-open.myhuaweicloud.com%2Fv1%2Fdiscovery%2Fkeys&status_code=302",
  "authorization_endpoint": "https://ap-southeast-2-oidc.huaweicloud.com/v1/authorize",
  "token_endpoint": "https://ap-southeast-2-oidc.huaweicloud.com/v1/tokens",
  "response_types_supported": [
